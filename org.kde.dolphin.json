@@ -114,8 +114,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/baloo-widgets-26.08.3.tar.xz",
-                    "sha256": "7274daae2ccfac64f79752443ee797d80e550f33beabebd5ed93bcc989a56f53",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/baloo-widgets-26.12.0.tar.xz",
+                    "sha256": "3f300afcdf28a365760449ddadc41551c6882d4df8ed2afe0ee6622468b66748",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -154,8 +154,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/konsole-26.08.3.tar.xz",
-                    "sha256": "3189d1d048300fbe0628eab001b8ea11bfd6fe4fb6c0bbabc7c5aa0461dad430",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/konsole-26.12.0.tar.xz",
+                    "sha256": "91713d56582b28da2545a12498791a40e53ffa1387945e2f23ace7b99ec3e3aa",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -175,8 +175,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/ffmpegthumbs-26.08.3.tar.xz",
-                    "sha256": "e55a6db0c4582648a6912fb2eebbd5a8cc60e6ef50a90dac03c75e7e69eb6347",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/ffmpegthumbs-26.12.0.tar.xz",
+                    "sha256": "7a5fb3aeec3c7345f6bce57921da610d104f4c36f6ec8101be11fba1e4ad0741",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -206,8 +206,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10080/ghostscript-10.08.0.tar.gz",
-                    "sha256": "caf199e3f233f1290b27d0972d636f66c303355f2353309b7bfddf1edda06b3d",
+                    "url": "https://github.com/ArtifexSoftware/ghostpdl-downloads/releases/download/gs10081/ghostscript-10.08.1.tar.gz",
+                    "sha256": "a5e504299d3a605b86d7306d73f8be37a4531a492de2bccc22f4c3ff3b1c6594",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 1157,
@@ -227,8 +227,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdegraphics-thumbnailers-26.08.3.tar.xz",
-                    "sha256": "529ea393d10d8cf6d6767b739e816b570dc6490d009d95ad8ff411d0bf935b80",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdegraphics-thumbnailers-26.12.0.tar.xz",
+                    "sha256": "8490fbfc198d313573c577a921738ba68859061a7f2031582ab825fe3baacb50",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -251,8 +251,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/dolphin-26.08.3.tar.xz",
-                    "sha256": "8d73851ba561f81b9aa27bba53157a59d9eeaa548fd82f0c9c2167b5a7c4a65d",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/dolphin-26.12.0.tar.xz",
+                    "sha256": "9183717f72c2a937fead2a5819b5d6f400c38b1345e73fa389a456d20d586a16",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -278,8 +278,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/dolphin-plugins-26.08.3.tar.xz",
-                    "sha256": "30e881b81afc75c1f8314fda7ebfd3b1c7a7cdc725453a2a715ed79074b2028a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/dolphin-plugins-26.12.0.tar.xz",
+                    "sha256": "1eba165d788a72293ad7b125a02872336da81c3972e08b2917f28f81a06ff12b",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -353,8 +353,8 @@
                 {
                     "type": "archive",
                     "dest": "JSON",
-                    "url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.11.tar.gz",
-                    "sha256": "713bdbe724dbb915ed50265ffe47e079a511980cb2427aa19076788bb64c3182",
+                    "url": "https://cpan.metacpan.org/authors/id/I/IS/ISHIGAKI/JSON-4.12.tar.gz",
+                    "sha256": "9a91c1ce0920c141c932bea0ed1dc7e9230e3a443b0da1c315b8086f1b3092cc",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 12847,
@@ -392,8 +392,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://samba.org/samba/ftp/stable/samba-4.25.2.tar.gz",
-                    "sha256": "d9b01dace5cadbc39f103eec4def471edce9af6c84f5ade95ecf47ddf0509f26",
+                    "url": "https://samba.org/samba/ftp/stable/samba-4.25.3.tar.gz",
+                    "sha256": "c16093f019b82c36b18e261d7719e6ccb3a9cbe4c86da3c94f2474f7629f0f34",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 4758,
@@ -496,8 +496,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkexiv2-26.08.3.tar.xz",
-                    "sha256": "7f4a9daa7bc050d8350ee4d5feb207121e31988de0c9883478d9fbde55bed927",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkexiv2-26.12.0.tar.xz",
+                    "sha256": "538b1c48faa05aa0c2d5775c95e39399963f7f76e4109396302aa49ef9414b95",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -534,8 +534,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/ark-26.08.3.tar.xz",
-                    "sha256": "97063f4f714ceb76ce02b9ed806c3177216b3a39f6ddd05980d2dbb3f8c7ca7a",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/ark-26.12.0.tar.xz",
+                    "sha256": "09bf4fb6e0a5624c20de58c15fcbfce9e9d55ae5df9daeed289a253cea4dd463",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
